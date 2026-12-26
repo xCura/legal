@@ -10,9 +10,129 @@
 <h1>プライバシーポリシー</h1>
 <p>株式会社xCura（以下「当方」）は、アプリ「Cura（キューラ）」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。</p>
 
+<section lang="en">
+<h2 id="google-user-data">Google User Data</h2>
+<p>This section explains how Cura, an iOS app operated by xCura Inc., accesses, uses, shares, protects, retains and deletes data received from Google. It applies to users who sign in with Google or connect Google Calendar or Google Tasks. Every connection is optional. For Google user data, this section takes precedence over the other sections of this policy. A Japanese translation follows.</p>
+<h3>G-1. Data we access</h3>
+<ul>
+<li>Google Sign-In (openid, email, profile): email address, Google account identifier and, if Google provides them, name and profile picture URL.</li>
+<li>List of calendars (calendar.calendarlist.readonly): the ID, name and display settings of your calendars. A calendar ID or name can be an email address.</li>
+<li>Events (calendar.events.readonly): for up to 10 calendars that you display in Google Calendar, the title, start and end time, location, status, event type, and participants' response statuses without their names or email addresses. We use only your own response. For chat we read events from today through Sunday of next week; for the evening message and reminders, the next 7 days; for the morning message, the day of the message. We do not request descriptions, participants' names or email addresses, or the meeting-link field. If a title or location itself contains a link or an address, we receive it as part of that text.</li>
+<li>Creating events (calendar.events.owned): when you tap "Add to calendar" on a confirmation card, we read that day's events on your primary calendar to avoid a duplicate, create one event (title, date and time, location), and keep its ID. If the same event already exists, we do not create another one and may keep the ID of that event. We never change or delete events.</li>
+<li>Google Tasks (tasks): we create, update, complete and reopen copies of the tasks you registered in Cura, in your default list, and keep only the IDs of those copies. We do not read your other tasks.</li>
+</ul>
+<h3>G-2. How we use it</h3>
+<ul>
+<li>Sign-In data: to sign you in, manage your account, answer your inquiries and investigate problems.</li>
+<li>List of calendars: to read only the calendars you display, and to tell which calendar an event is on.</li>
+<li>Events: so that your character can mention your plans in chat, in the optional evening and morning messages and in optional reminders before an event; and to leave out events you declined.</li>
+<li>Creating events and copying tasks: only as you request in the app.</li>
+<li>Chat text that mentions your plans: for the features you use in the app, namely later replies, records your character keeps about you, the morning message, read-aloud audio, voice guides, voice calls and alarm messages.</li>
+</ul>
+<p>We do not use raw, derived, aggregated or anonymized Google user data for advertising, for credit or lending decisions, or to develop, improve or train AI or machine learning models. We count how often features are used (for example, that an event was added or a task was registered) without the content of events or tasks. We do not create or share aggregated or anonymized data from the content of your events or tasks. Our usage analysis does not read the text of chats; it counts messages and their length.</p>
+<h3>G-3. Sharing, transfer and disclosure</h3>
+<p>We do not sell Google user data. We do not transfer it to advertising platforms, data brokers or information resellers. We transfer it only to the following recipients, and only to provide the features above.</p>
+<ul>
+<li>Anthropic (United States), AI text: event titles, times, locations and calendar names for chat; titles and times for the morning message; and chat text that may mention your plans. We remove street numbers written in common Japanese formats (for example 1丁目, 1-2-3 or 三番一号) from locations; other formats may be sent as written. Titles are sent as written, shortened to 40 characters, with line breaks and invisible characters removed. Under its commercial terms, Anthropic may not train models on this content. Anthropic deletes it within 30 days, unless enforcement of its usage policy or the law requires longer. When you ask your character to look something up about a plan (for example, how to get to tomorrow's appointment), the AI may run a web search with Anthropic's web search tool, and the search words may include the title or location of that event. Anthropic runs the search through the search providers it engages as subprocessors (listed at <a href="https://trust.anthropic.com/subprocessors">https://trust.anthropic.com/subprocessors</a>); we do not send those search words to any other service ourselves.</li>
+<li>ElevenLabs (United States), voice: the text to be spoken when you use read-aloud, voice guides, voice calls or alarms and, for a voice call, recent chat text and your speech. This text may mention your plans. On our ElevenLabs account, the setting that allows data to be used to improve its models is turned off. The history of generated speech, including the text, stays in our ElevenLabs account; we do not delete it on a schedule. Voice call transcripts are set to be deleted after the call.</li>
+<li>Rakuten (Japan), product search: when you tap a shopping suggestion card, the short search words on the card are sent to Rakuten's product search. Our server builds those words only from a fixed list of clothing words (colours, types of clothing, shapes and materials, plus "ladies" and "mens"). Words outside the list, such as event titles, places and people's names, are not sent.</li>
+<li>Supabase (a United States company), hosting: the data listed in G-5 as kept on our servers. Our database and files are stored in Tokyo, Japan. Our server functions (Supabase Edge Functions) may run outside Japan, including in the United States.</li>
+<li>Google: events you add and tasks you copy go to your own Google account.</li>
+</ul>
+<p>Google Calendar and Google Tasks data is not sent to our analytics, crash-report or advertising-measurement services.</p>
+<p>We may also disclose Google user data where the law requires it, or for security purposes such as investigating abuse.</p>
+<p>People at xCura do not read Google user data, except with your prior agreement to view specific data, when necessary to investigate a security issue or abuse, or where the law requires.</p>
+<h3>G-4. Protection</h3>
+<p>Data is encrypted in transit (TLS), and our hosting provider encrypts stored data at rest. Our server additionally encrypts Google connection tokens before storing them. Through the app, each user can access only their own data. Administrator access is limited to the people who operate the service.</p>
+<h3>G-5. Retention</h3>
+<p>We keep Google user data only as long as needed to provide the features above, and delete it as described below.</p>
+<p>On our servers:</p>
+<ul>
+<li>Event list and list of calendars: not stored. They are discarded after each request.</li>
+<li>Connection tokens: until you disconnect, delete your account, or we detect that the connection is no longer valid.</li>
+<li>Chat messages, records made from chats (things to remember, the state of the story, summaries), and read-aloud or voice-guide audio that may mention your plans: until you delete your account or ask us to delete them (G-6). We keep them because your character continues to use them in later chats. Resetting a chat hides the messages and clears some records, but does not delete the messages. We keep the messages of a reset chat to improve the features you use in Cura, until you delete your account or ask us to delete them.</li>
+<li>Alarm text and audio: 7 days.</li>
+<li>Event ID and the details on a confirmation card: with the chat, until you delete your account.</li>
+<li>Tasks registered in Cura and their Google Tasks IDs: until you delete the task or your account. If you delete a task while Google Tasks is not connected, its ID is kept until the copy can be marked completed, you disconnect Google Tasks, or you delete your account.</li>
+<li>Sign-In data: until you delete your account.</li>
+<li>Records kept after account deletion: request logs (internal user ID, date and time, API path, status, duration and a fixed error code), usage and cost logs (AI model, numbers of tokens and characters, cost), feature-usage records (for example, that an event was added), and point, chat-reset and purchase records. They contain no event, task or chat content. We delete request logs 90 days after account deletion. When you delete your account, we replace your user ID in usage and cost logs, feature-usage records and chat-reset records with a different number, and keep these records without a time limit to improve the service. We keep purchase and point records for seven years for accounting.</li>
+<li>Database backups: we do not keep database backups.</li>
+</ul>
+<p>On your device: titles and times of the next 7 days' events, the text of prepared messages, and scheduled notifications. They are removed when you turn off 推しからの声かけ (messages from your character), turn off both 声かけに、予定を使う (use my events) and 予定の前に声をかける (remind me before an event), disconnect Google Calendar, switch accounts or delete your account. If you turn off only one of those two settings, the event list stays on your device for the other, and the text of a message already delivered stays until 24 hours after the event starts. Notifications already delivered stay until you clear them; switching accounts or deleting your account also clears them.</p>
+<h3>G-6. Deletion</h3>
+<ul>
+<li>Disconnect: for Google Calendar, Profile tab &gt; 設定・アカウント・規約 (opens Settings) &gt; 接続済みアプリ (Connected apps). For Google Tasks, the same section &gt; タスクの写し先, which opens the タスク管理 (Tasks) screen, then 写し先 (Copy destination). We delete the stored tokens for that service and ask Google to revoke Cura's access. Because Google revokes all of Cura's access at once, disconnecting one service may disconnect the other. You can also remove Cura's access, including Google Sign-In, at <a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a>.</li>
+<li>Delete your account: Profile tab &gt; 設定・アカウント・規約 &gt; アカウントとデータを削除 (Delete account and data). We delete the data listed in G-5 from our servers, except the records kept after account deletion listed there.</li>
+<li>Ask us: email info@xcura.care to delete chat messages, records and audio that mention your Google data without deleting your account. We will delete them from our servers within 30 days.</li>
+<li>Events and tasks already created in your Google account stay there. If you delete a task in Cura while connected, we mark the copy completed, retrying later if it fails. We do not delete it.</li>
+</ul>
+<h3>G-7. Limited Use</h3>
+<p>Cura's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google Workspace APIs are not used to develop, improve, or train generalized or non-personalized AI and/or ML models.</p>
+</section>
+
+<section>
+<h2>Google のデータの取り扱い（上の英語の節の和訳）</h2>
+<p>株式会社xCura が運営する iOS アプリ「Cura」が、Google から受け取るデータをどう読み、使い、外部へ渡し、守り、保存し、削除するかを説明します。Google でログインした方と、Google カレンダーまたは Google タスクをつないだ方が対象です。どの連携も任意です。Google のデータについては、この節の内容が本ポリシーのほかの節より優先します。</p>
+<h3>G-1. 読むデータ</h3>
+<ul>
+<li>Google ログイン（openid・email・profile）: メールアドレスと Google アカウントの識別子。Google から渡された場合は、名前とプロフィール写真の URL も受け取ります。</li>
+<li>カレンダーの一覧（calendar.calendarlist.readonly）: カレンダーの ID・名前・表示の設定。カレンダーの ID や名前がメールアドレスのことがあります。</li>
+<li>予定（calendar.events.readonly）: あなたが Google カレンダーで表示にしているカレンダー（最大10本）の予定の題名、開始と終了の日時、場所、状態、予定の種類、参加者の返事の状態（出席・欠席・未定・未回答。名前とメールアドレスは含みません）。そのうち使うのは、あなた自身の返事だけです。会話では今日から来週の日曜までの予定を読みます。前の晩の一言と予定の前の声かけでは7日先まで、朝の一言ではその日の予定を読みます。予定の説明文、参加者の名前とメールアドレス、会議のリンクの欄は求めません。題名や場所にリンクや住所が書かれている場合は、その文字のまま受け取ります。</li>
+<li>予定の作成（calendar.events.owned）: 確認のカードで［カレンダーに入れる］を押したときに、同じ予定を二重に作らないようその日の主カレンダーの予定を読み、予定を1件作り（題名・日時・場所）、その識別子を保存します。同じ予定がすでにある場合は新しく作らず、その予定の識別子を保存することがあります。予定を書き換えたり、消したりはしません。</li>
+<li>Google タスク（tasks）: Cura に登録したタスクの写しを、既定のリストに作り、更新し、完了にし、未完に戻します。保存するのは、写したタスクの識別子だけです。あなたのほかのタスクは読みません。</li>
+</ul>
+<h3>G-2. 使いみち</h3>
+<ul>
+<li>ログインの情報: ログイン、アカウントの管理、お問い合わせへの対応、問題の調査。</li>
+<li>カレンダーの一覧: 表示にしているカレンダーだけを読むためと、予定がどのカレンダーにあるかを見分けるため。</li>
+<li>予定: キャラクターが、会話、任意の前の晩の一言と朝の一言、任意の予定の前の声かけで、あなたの予定に触れるため。あなたが不参加と答えた予定を除くためにも使います。</li>
+<li>予定の作成とタスクの写し: あなたがアプリで頼んだ分だけ行います。</li>
+<li>予定に触れた会話の文: あなたが使う機能のために使います。以後の返事、キャラクターがあなたについて残す記録、朝の一言、読み上げの音声、ガイドの音声、音声通話、目覚ましの文面です。</li>
+</ul>
+<p>Google のデータは、そのままの形でも、そこから作ったもの・集計したもの・匿名にしたものでも、広告、信用や貸付の判断、AI・機械学習モデルの開発・改善・学習に使いません。機能が使われた回数（予定を入れた、タスクを登録した、など）は数えますが、予定やタスクの中身は含めません。予定やタスクの中身から、集計や匿名のデータを作ることも、外部へ渡すこともありません。利用状況の分析では会話の文を読まず、発言の数と長さだけを数えます。</p>
+<h3>G-3. 外部への提供</h3>
+<p>Google のデータを販売しません。広告の事業者、データブローカー、情報の再販業者へ渡しません。渡すのは次の相手だけで、上記の機能を提供するために必要な場合に限ります。</p>
+<ul>
+<li>Anthropic（米国・AI による文の生成）: 会話では予定の題名・日時・場所・カレンダー名、朝の一言では題名と時刻を送ります。予定に触れた会話の文も送ります。場所からは、日本でよく使う書き方の番地（1丁目、1-2-3、三番一号など）を取り除きます。それ以外の書き方の番地は、そのまま送られることがあります。題名は、40字までに切り、改行と見えない文字を除いて、そのまま送ります。Anthropic は、商用の利用規約により、この内容をモデルの学習に使えません。Anthropic は、利用ポリシーの執行や法令で必要な場合を除き、30日以内に削除します。予定について調べものを頼んだとき（「明日の予定の場所までの行き方」など）は、AI が Anthropic の web 検索の道具で検索することがあり、検索語にその予定の題名や場所が入ることがあります。検索は、Anthropic が委託している検索の事業者を通じて Anthropic が行います（委託先の一覧: <a href="https://trust.anthropic.com/subprocessors">https://trust.anthropic.com/subprocessors</a>）。当方からその検索語をほかのサービスへ送ることはありません。</li>
+<li>ElevenLabs（米国・音声）: 読み上げ、ガイドの音声、音声通話、目覚ましを使ったときの、読み上げる文。音声通話では、直近の会話の文とあなたの発話も送ります。これらの文が、あなたの予定に触れていることがあります。当方の ElevenLabs のアカウントでは、データをモデルの改善に使うことを許す設定をオフにしています。作った音声の履歴は、読み上げた文と一緒に、当方の ElevenLabs のアカウントに残ります。決まった日数で消すことはしていません。音声通話の文字起こしは、通話のあとに消す設定にしています。</li>
+<li>楽天（日本・商品の検索）: 買い足しの提案のカードを押したとき、カードにある短い検索語を楽天の商品検索へ送ります。この語は、あらかじめ決めた服の言葉の一覧（色、服の種類、形、素材と「レディース」「メンズ」）にある言葉だけで、当方のサーバーが作ります。予定の題名、場所、人の名前のような、一覧にない言葉は送りません。</li>
+<li>Supabase（米国の会社・データの保管）: G-5 でサーバーに保存すると書いたデータ。データベースとファイルは、日本（東京）に保存しています。当方のサーバーの関数（Supabase Edge Functions）は、米国を含む日本の外で動くことがあります。</li>
+<li>Google: あなたが入れた予定と写したタスクは、あなた自身の Google アカウントへ送ります。</li>
+</ul>
+<p>Google カレンダーと Google タスクのデータは、利用分析、不具合の検知、広告の計測のサービスへ送りません。</p>
+<p>法令で必要な場合と、不正利用の調査などの安全のために必要な場合は、Google のデータを開示することがあります。</p>
+<p>当方の担当者は、Google のデータを読みません。ただし、特定のデータを見ることにあなたがあらかじめ同意した場合、安全や不正利用の調査に必要な場合、法令で必要な場合を除きます。</p>
+<h3>G-4. 安全管理</h3>
+<p>通信は暗号化しています（TLS）。保存したデータは、保管先の事業者が暗号化しています。Google との接続の情報は、当方のサーバーでさらに暗号化してから保存します。アプリからは、利用者は自分のデータにだけアクセスできます。管理者としてアクセスできるのは、サービスを運用する者だけです。</p>
+<h3>G-5. 保存期間</h3>
+<p>Google のデータは、上記の機能を提供するために必要な期間だけ保存し、次のとおり削除します。</p>
+<p>サーバー:</p>
+<ul>
+<li>予定の一覧とカレンダーの一覧: 保存しません。読むたびに破棄します。</li>
+<li>接続の情報: 接続を解除するか、退会するか、接続が無効になったと当方が検知するまで。</li>
+<li>予定に触れていることがある会話の文、会話から作った記録（覚えておくこと・物語の状態・要約）、読み上げとガイドの音声: 退会するか、削除を依頼するまで（G-6）。キャラクターが以後の会話で使い続けるために保存します。会話をリセットすると、会話は画面に表示されなくなり、一部の記録は消えますが、会話の文は削除されません。リセットした会話の文は、アプリの機能改善のために、退会するか削除を依頼するまで保存します。</li>
+<li>目覚ましの文面と音声: 7日間。</li>
+<li>予定の識別子（作った予定のもの。同じ予定がすでにあった場合は、その予定のもの）と、確認のカードの内容: 会話と一緒に、退会するまで。</li>
+<li>Cura に登録したタスクと、Google タスクの識別子: タスクを削除するか、退会するまで。Google タスクをつないでいない間にタスクを削除した場合は、写しを完了にできるか、Google タスクの接続を解除するか、退会するまで、識別子を保存します。</li>
+<li>ログインの情報: 退会するまで。</li>
+<li>退会後も残る記録: リクエストの記録（内部の利用者ID、日時、API の経路、結果、かかった時間、決まった形のエラーの符号）、利用量と費用の記録（AI のモデル、トークンと文字の数、費用）、機能を使った記録（予定を入れた、など）、ポイント・会話のリセット・購入の記録。予定、タスク、会話の中身は含みません。リクエストの記録は、退会から90日で削除します。利用量と費用の記録、機能を使った記録、会話のリセットの記録は、退会のときに利用者の ID を別の番号に置き換え、サービスの改善のために期限を決めずに保存します。購入とポイントの記録は、会計のために7年保存します。</li>
+<li>データベースのバックアップ: バックアップは取っていません。</li>
+</ul>
+<p>お使いの端末: 7日先までの予定の題名と時刻、用意した声かけの文面、通知の予約。「推しからの声かけ」をオフにしたとき、「声かけに、予定を使う」と「予定の前に声をかける」を両方オフにしたとき、Google カレンダーの接続を解除したとき、アカウントを切り替えたとき、退会したときに消えます。2つの設定の片方だけをオフにした場合は、もう片方のために予定の控えが端末に残り、すでに届いた声かけの文面は、予定が始まってから24時間たつまで残ります。すでに届いた通知は、あなたが消すまで残ります。アカウントの切り替えと退会では、届いた通知も消えます。</p>
+<h3>G-6. 削除</h3>
+<ul>
+<li>接続の解除: Google カレンダーは、Profile タブ &gt;「設定・アカウント・規約」&gt; 接続済みアプリ。Google タスクは、同じ「接続済みアプリ」の「タスクの写し先」から開く「タスク管理」の画面の「写し先」の欄。そのサービスについて保存していた接続の情報（トークン）を削除し、Cura への許可の取り消しを Google に依頼します。Google は Cura への許可をまとめて取り消すため、片方を解除すると、もう片方も切れることがあります。Google ログインを含む Cura への許可は、<a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a> でも取り消せます。</li>
+<li>退会: Profile タブ &gt;「設定・アカウント・規約」&gt; アカウントとデータを削除。G-5 のデータをサーバーから削除します。G-5 に書いた「退会後も残る記録」は除きます。</li>
+<li>削除の依頼: 退会せずに、Google のデータに触れた会話の文・記録・音声を消したい場合は、info@xcura.care へご連絡ください。30日以内にサーバーから削除します。</li>
+<li>あなたの Google アカウントにすでに作った予定とタスクは、そのまま残ります。Google タスクをつないだまま Cura でタスクを削除すると、写しを完了にします（失敗したときは、あとでやり直します）。写しは削除しません。</li>
+</ul>
+<h3>G-7. Limited Use</h3>
+<p>Cura が Google の API から受け取った情報の利用と、ほかのアプリへの転送は、Limited Use の要件を含む <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>に従います。Google Workspace の API を、汎用の、または個人向けでない AI・機械学習モデルの開発・改善・学習に使いません。</p>
+</section>
+
 <h2>1. 取得する情報</h2>
 <ul>
-<li><strong>アカウント情報</strong>: 匿名アカウントの識別子。アカウント登録をした場合は、登録に使った手段に応じて、メールアドレスと、外部サービス（Apple・Google・LINE）が発行する利用者の識別子を取得します</li>
+<li><strong>アカウント情報</strong>: 匿名アカウントの識別子。アカウント登録をした場合は、登録に使った手段に応じて、メールアドレスと、外部サービス（Apple・Google・LINE）が発行する利用者の識別子を取得します。Google で登録した場合は、Google から渡された名前とプロフィール写真の URL も受け取ります</li>
 <li><strong>登録情報</strong>: 呼ばれたい名前（ニックネーム）、年齢層、性別（任意）</li>
 <li><strong>自己紹介（任意）</strong>: マイページで入力した自己紹介の文。すべてのキャラクターがあなたを知って会話するためにAIへ送信し、保存します。マイページでいつでも編集・削除でき、退会で消えます</li>
 <li><strong>なりたい自分（任意）</strong>: コーチングモードのために入力した、なりたい姿の一文・手本にしたい人物・大切にしたい価値（最大3つ）。コーチングをオンにしたキャラクターが、相談の返事でその姿に照らして話すためにAIへ送信し、保存します。治療や診断の目的には使いません。マイページでいつでも編集・削除でき、退会で消えます</li>
@@ -21,20 +141,21 @@
 <li><strong>会話から抽出した記録</strong>: 会話の中であなたが話した内容から、覚えておくこと（呼び方・約束）と物語の状態（二人の関係・暮らし・進行中の出来事・あなたが自分から話した予定や出来事）を、AIが短くまとめて保存します。物語の状態へ取り込む出来事・暮らしには、からだや体調の数値・お金の数字・病名や薬・危機に関わる相談を保存しません。物語の状態は会話のリセットで消え、この記録の全部が退会で消えます</li>
 <li><strong>添付した写真</strong>: 湊のチャットで添付した食事・食材の写真と、心愛のチャットで添付したメッセージのスクリーンショット（相手の方の文面が含まれる場合があります）。カロリー推定と返信の相談のためAIへ送信し、会話履歴の表示のため保存します</li>
 <li><strong>カルテ（湊・キューラ）</strong>: 身長・体重・目標体重・活動量（湊またはキューラのチャットでカルテとして入力した場合）。記録したキャラクターとの栄養の相談のためAIへ送信し、保存します</li>
-<li><strong>体調カルテ・体調ノート（ツキ・キューラ・任意）</strong>: 生理開始日・終了日、普段の周期、その日の体調・症状・気分・経血量、睡眠時間、基礎体温、服薬状況とメモ（ツキまたはキューラのチャット、またはマイページで、同意のうえ記録した場合）。記録したキャラクターとの相談と次の生理の目安の表示に使い、AIへ送信し、保存します。同意は記録するキャラクターごとにいただき、同意の画面でキューラも読むことをお知らせします（下記「キャラクターごとの記録とキューラ」）。各項目は任意で、避妊・診断・治療の目的には使えません。マイページで編集・削除でき、「ノートを全部消す」で、キャラクターごと、またはすべてのキャラクターの分の同意を撤回し、記録と会話に付いた記録の札を削除できます。退会でも削除します</li>
+<li><strong>体調カルテ・体調ノート（ツキ・キューラ・任意）</strong>: 生理開始日・終了日、普段の周期、その日の体調・症状・気分・経血量、睡眠時間、基礎体温、服薬状況とメモ（ツキまたはキューラのチャット、またはマイページで、同意のうえ記録した場合）。記録したキャラクターとの相談と次の生理の目安の表示に使い、AIへ送信し、保存します。同意は記録するキャラクターごとにいただき、同意の画面でキューラも読むことをお知らせします（下記「キャラクターごとの記録とキューラ」）。各項目は任意で、避妊・診断・治療の目的には使えません。マイページで編集・削除でき、「ノートを全部消す」で、キャラクターごと、またはすべてのキャラクターの分の同意を撤回し、記録と会話に付いた記録のカードを削除できます。退会でも削除します</li>
 <li><strong>レシートの内容（キューラ・自作キャラクター・任意）</strong>: キューラ、または家計メモを付けた自作キャラクターのチャットで添付したレシート・値札・カート画面から読み取った店名・日付・品目・金額（家計メモ）。家計メモの表示と集計にだけ使い、AIへ送信し、保存します。マイページの家計メモから1件ずつでも全部でも削除でき、退会で消えます</li>
 <li><strong>目覚ましの声（目覚ましを設定した場合）</strong>: 目覚ましを設定したキャラクターとの前夜の会話から、翌朝の目覚ましの文面をAIが短く作り、音声合成して端末に届けます。文面には人名・返信相談の中身・体調・お金・交際相手の話を入れません。文面と音声はサーバーに7日間だけ保存し、その後削除します。起床時刻は端末にだけ保存します</li>
-<li><strong>朝の一言（推しからの声かけをオンにした場合）</strong>: 声かけの差出人のキャラクターとの前日の会話から、翌朝の通知の文面をAIが短く作ります。設定で「朝の一言に、今日の予定を使う」をオンにし、Google カレンダーをつないでいる場合は、その日の予定の題名と時刻も、文面を作るためにAIへ送ります。文面には人名・体調・お金の話を入れません。文面はサーバーに保存せず、お使いの端末にだけ保存します。通知はロック画面に表示されます</li>
+<li><strong>朝の一言（推しからの声かけをオンにした場合）</strong>: 声かけの差出人のキャラクターとの前日の会話から、翌朝の通知の文面をAIが短く作ります。設定で「声かけに、予定を使う」をオンにし、Google カレンダーをつないでいる場合は、その日の予定の題名と時刻も、文面を作るためにAIへ送ります。文面には人名・体調・お金の話を入れません。文面はサーバーに保存せず、お使いの端末にだけ保存します。通知はロック画面に表示されます</li>
+<li><strong>前の晩の一言（推しからの声かけをオンにした場合・任意）</strong>: 設定で「声かけに、予定を使う」をオンにし、Google カレンダーをつないでいる場合、翌日の予定の題名と時刻を、お使いの端末で決まった文面に入れて通知します。AIへは送りません。通知はロック画面に表示されます</li>
 <li><strong>位置情報（許可した場合）</strong>: 端末で町名・丁目まで丸めたものをAIへ送ります。緯度経度は送らず、サーバに保存しません。マイページでいつでもOFFにできます。天気に使う場合は、その回のうちに都道府県（北海道・鹿児島県・沖縄県は市町村）を気象庁の予報区のコードへ変換して予報を取得し、変換に使った地名とコードはあなたに紐づけて保存しません（サーバに残るのは予報区ごとの予報だけです）。天気は気象庁の予報を利用しています（出典：気象庁ホームページ <a href="https://www.jma.go.jp/">https://www.jma.go.jp/</a>）</li>
-<li><strong>記録帳（イーサン・キューラ・任意）</strong>: イーサンまたはキューラのチャットでタスクとして登録した場合の、やることの題名・補足・締め切り・完了状況。締め切りが近いときに記録したキャラクターが会話で触れるために保存し、AIへ送信します。マイページの記録帳からいつでも直せて、1件ずつ削除でき、退会で消えます。設定で iOS のリマインダー・Todoist・Google タスクへ写すことを選んだ場合は、同じ内容をその先へ送ります（下記3）</li>
-<li><strong>Google カレンダー（任意・2026-11-19改訂）</strong>: つないだ場合、あなたが Google カレンダーで表示にしているカレンダー（最大10本）の、今日から来週の日曜までの予定を会話の往復ごとに読み、返事を作るためにAIへ送ります。読むのは予定の題名・日時・場所・カレンダー名と、あなた自身の出欠だけです。予定の説明文、参加者の名前やメールアドレス、会議のURLは読みません。場所は番地より後ろを削ってからAIへ送ります。読んだ予定の一覧は、サーバーに保存しません。予定に触れたキャラクターの返事は、ほかの返事と同じく会話内容として保存し、上記の「会話から抽出した記録」と以後の会話に使います。確認の札で［カレンダーに入れる］を押した予定だけを、あなたの主カレンダーに新しく作ります（題名・日時・場所）。同じ予定を二重に作らないように、作る前にその日の主カレンダーの予定を読みます。すでにある予定を書き換えたり、消したりはしません。作った予定の識別子は、札と一緒に保存します</li>
+<li><strong>タスク管理（イーサン・キューラ・任意）</strong>: イーサンまたはキューラのチャットでタスクとして登録した場合の、やることの題名・補足・締め切り・完了状況。締め切りが近いときに記録したキャラクターが会話で触れるために保存し、AIへ送信します。マイページのタスク管理からいつでも直せて、1件ずつ削除でき、退会で消えます。設定で iOS のリマインダー・Todoist・Google タスクへ写すことを選んだ場合は、同じ内容をその先へ送ります（下記3）</li>
+<li><strong>Google カレンダー（任意・2026-11-19改訂）</strong>: つないだ場合、あなたが Google カレンダーで表示にしているカレンダー（最大10本）の、今日から来週の日曜までの予定を会話の往復ごとに読み、返事を作るためにAIへ送ります。読むのは予定の題名・日時・場所・状態・予定の種類・カレンダー名と、参加者の返事の状態（出席・欠席・未定・未回答。名前とメールアドレスは含みません）です。そのうち使うのは、あなた自身の返事だけです。予定の説明文、参加者の名前やメールアドレス、会議のリンクの欄は読みません。題名や場所にリンクや住所が書かれている場合は、その文字のまま受け取ります。場所は、日本でよく使う書き方の番地を取り除いてからAIへ送ります。それ以外の書き方の番地は、そのまま送られることがあります。読んだ予定の一覧は、サーバーに保存しません。予定に触れたキャラクターの返事は、ほかの返事と同じく会話内容として保存し、上記の「会話から抽出した記録」と以後の会話に使います。確認のカードで［カレンダーに入れる］を押した予定だけを、あなたの主カレンダーに新しく作ります（題名・日時・場所）。同じ予定を二重に作らないように、作る前にその日の主カレンダーの予定を読みます。すでにある予定を書き換えたり、消したりはしません。作った予定の識別子は、カードと一緒に保存します。同じ予定がすでにあった場合は、その予定の識別子を保存することがあります</li>
 <li><strong>iPhone のカレンダー（任意・2026-11-18追加）</strong>: マイページで「iPhone のカレンダーを読む」をオンにし、iOS でカレンダーへのアクセスを許可した場合、今日から7日先までの予定（題名・開始と終了の時刻・終日かどうか）をお使いの端末で読みます。誕生日のカレンダーと、「不参加」と答えた予定は読みません。文字の会話で返事を作るたびに、予定の題名と時刻をAIへ送ります（サーバに保存しません）。マイページでいつでもオフにできます</li>
-<li><strong>iPhone のカレンダーへの書き込み（任意・2026-11-18追加）</strong>: iOS でカレンダーへのアクセスを許可している場合、会話で頼み、確認の札で［カレンダーに入れる］を押した予定だけを、iPhone の既定のカレンダーに作ります。書き込むのは予定の題名・日時（終日の予定は日付）・場所（ある場合）です。同じ予定を二重に作らないように、書き込む前にその日の予定をお使いの端末で確かめます。書き込みはお使いの端末の中で行い、当方のサーバを経由しません。Google カレンダーにも書き込める場合は、最初に入れ先（iPhone・Google・両方）を選んでいただきます。その選択と、入れた予定の控え（題名は含みません）を端末に保存します</li>
+<li><strong>iPhone のカレンダーへの書き込み（任意・2026-11-18追加）</strong>: iOS でカレンダーへのアクセスを許可している場合、会話で頼み、確認のカードで［カレンダーに入れる］を押した予定だけを、iPhone の既定のカレンダーに作ります。書き込むのは予定の題名・日時（終日の予定は日付）・場所（ある場合）です。同じ予定を二重に作らないように、書き込む前にその日の予定をお使いの端末で確かめます。書き込みはお使いの端末の中で行い、当方のサーバを経由しません。Google カレンダーにも書き込める場合は、最初に入れ先（iPhone・Google・両方）を選んでいただきます。その選択と、入れた予定の控え（題名は含みません）を端末に保存します</li>
 <li><strong>iPhone のリマインダー（任意・2026-11-18追加）</strong>: マイページで「iPhone のリマインダーを読む」をオンにし、iOS でリマインダーへのアクセスを許可した場合、あなたが選んだリストにある、まだ終わっていないやることの題名と期日をお使いの端末で読みます。文字の会話で返事を作るたびに、その題名と期日をAIへ送ります（サーバに保存しません）。ほかの人と共有しているリストを選ぶと、共有相手が書いたやることもAIへ送られます。マイページでいつでもオフにできます</li>
-<li><strong>予定の前の声かけ（任意・2026-11-18追加）</strong>: マイページで「予定の前に声をかける」をオンにした場合、iPhone のカレンダーと、つないだ Google カレンダーにある今日から7日先までの予定をもとに、予定の前に届く推しからの通知をお使いの端末で予約します。Google カレンダーの予定は、当方のサーバが題名と時刻を読み取って端末へ渡します（保存しません）。予定の題名と時刻は、通知の予約のために端末にだけ控えます。通知には予定の題名が入り、ロック画面に表示されます</li>
+<li><strong>予定の前の声かけ（任意・2026-11-18追加）</strong>: マイページで「予定の前に声をかける」をオンにした場合、iPhone のカレンダーと、つないだ Google カレンダーにある今日から7日先までの予定をもとに、予定の前に届く推しからの通知をお使いの端末で予約します。Google カレンダーの予定は、当方のサーバが題名と時刻を読み取って端末へ渡します（保存しません）。予定の題名と時刻は、通知の予約のために端末にだけ控えます。「声かけに、予定を使う」だけをオンにした場合も、同じように控えます。通知には予定の題名が入り、ロック画面に表示されます</li>
 <li><strong>占い帳（ロゼ・キューラ・自作キャラクター・任意）</strong>: 本名（姓・名とふりがな）・生年月日・出生時刻・出生地（ロゼ・キューラ・占い帳を付けた自作キャラクターのチャット、またはマイページで入力した場合）。占いの読みにだけ使い、算出した星座・干支・画数などの値とあわせてAIへ送信し、保存します。マイページからいつでも削除でき、退会で消えます</li>
 <li><strong>服の相談（心愛・キューラ・自作キャラクター・任意／2026-10-24追加・2026-10-25改訂）</strong>: クローゼットに登録した服の写真（チャットで送った写真から登録した場合はその写真の写し）、写真や商品ページからAIが付けた服の属性（種類・色・柄・季節・ブランド等）、貼り付けた商品ページのURL、服についてのメモ、身長・体型についてあなたが使った言葉・好きな系統・着ないもの。写真と商品ページの文は属性を付けるためにAIへ送信し、登録した服の属性と身長・体型の言葉・好みは、服の相談の会話と毎朝のコーデの提案のためにAIへ送信します。商品ページのURLを貼った場合は、当方のサーバがそのページと商品画像を取得します。写真に顔が写らないようにしてください。注文メール・注文履歴の画面写真と、着た日の全身写真は、服の属性を付けるためだけにAIへ送信し、写真そのものは保存せず処理後に削除します（登録されるのは属性だけ）。記録したキャラクターごとに保存し、ほかのキャラクターへは渡しません（キューラは下記の要約で服の件数を読み、毎朝のコーデを組むときだけ、すべてのキャラクターのクローゼットの服の属性を読みます）。毎朝のコーデの通知は端末の中だけで予約し、出した組と「これにした」の記録はキューラまたは心愛の記録として保存します。アプリからいつでも直せて削除でき、退会で写真ごと消えます</li>
-<li><strong>キャラクターごとの記録とキューラ（2026-10-20追加）</strong>: カルテ・体調カルテ・体調ノート・占い帳・レシートの内容（家計メモ）・記録帳・献立帳・歩みの帳は、記録したキャラクターごとに分けて保存し、そのキャラクターとの会話に使います。ほかのキャラクターは読みません。ただし、アプリの案内係であるキューラは、あなたの記録をまとめて見る窓口として、すべてのキャラクターの記録を読み、その要約をキューラとの会話のためにAIへ送信します。要約に含めるのは、カルテの数値、生年月日（本名・ふりがな・出生時刻・出生地は含めません）、体調ノートのいまの時期・次の生理の目安・直近14日の症状の回数（同意したキャラクターの分だけ。メモや自由記入は含めません）、家計メモの今月の合計と件数、記録帳の未完の件数、献立帳の最新の献立名、歩みの帳の最新の一歩、クローゼットの服の件数（種類ごと・2026-10-24追加）です。毎朝のコーデを組むときに限り、キューラはすべてのキャラクターのクローゼットの服の属性（種類・色・柄等。写真は含めません）も読みます（2026-10-25追加）</li>
+<li><strong>キャラクターごとの記録とキューラ（2026-10-20追加）</strong>: カルテ・体調カルテ・体調ノート・占い帳・レシートの内容（家計メモ）・タスク管理・献立帳・歩みの帳は、記録したキャラクターごとに分けて保存し、そのキャラクターとの会話に使います。ほかのキャラクターは読みません。ただし、アプリの案内係であるキューラは、あなたの記録をまとめて見る窓口として、すべてのキャラクターの記録を読み、その要約をキューラとの会話のためにAIへ送信します。要約に含めるのは、カルテの数値、生年月日（本名・ふりがな・出生時刻・出生地は含めません）、体調ノートのいまの時期・次の生理の目安・直近14日の症状の回数（同意したキャラクターの分だけ。メモや自由記入は含めません）、家計メモの今月の合計と件数、タスク管理の未完の件数、献立帳の最新の献立名、歩みの帳の最新の一歩、クローゼットの服の件数（種類ごと・2026-10-24追加）です。毎朝のコーデを組むときに限り、キューラはすべてのキャラクターのクローゼットの服の属性（種類・色・柄等。写真は含めません）も読みます（2026-10-25追加）</li>
 <li><strong>購入情報（月額プランに加入した場合）</strong>: App Storeでの購入に関する情報（取引の識別子、購入・更新・解約・返金の日時、購読の状態と期間、商品の種類）。決済はAppleが行い、当方はクレジットカード番号等の支払情報を取得しません</li>
 <li><strong>作成コンテンツ</strong>: 自作シチュエーションの希望文と生成された場面設定</li>
 <li><strong>利用状況</strong>: 機能の利用回数・操作イベント（会話本文・名前は含みません）、アプリの動作情報</li>
@@ -56,47 +177,40 @@
 <p>サービス提供に必要な範囲で、以下の外部サービスに情報を送信します。下表の広告の計測（AppsFlyer・X）を除き、いずれも処理のための送信であり、販売や広告目的の提供は行いません。広告の計測でも、情報の販売は行いません（2026-11-02改訂）。</p>
 <table>
 <tr><th>送信先</th><th>送信する情報</th><th>目的</th></tr>
-<tr><td>Anthropic（米国）</td><td>会話内容（音声通話の文字起こしを含みます・2026-11-19追加）・登録した名前・自己紹介・なりたい自分（一文・手本・価値。コーチングをオンにしたキャラクターのみ）・添付した写真（湊の食事・食材、心愛のスクリーンショット）・カルテ（身長・体重等。記録したキャラクターのチャット、およびキューラのチャットでは要約）・体調カルテ・体調ノート（生理日・周期・体調・症状・気分・睡眠時間・基礎体温・服薬状況・メモ。同意して記録したキャラクターのチャット、およびキューラのチャットでは要約）・レシートの内容（店名・日付・品目・金額。記録したキャラクターのチャット、およびキューラのチャットでは今月の合計と件数）・現在地（町名まで。許可した場合）・占い帳（本名・生年月日・出生時刻・出生地とそこから算出した値。記録したキャラクターのチャット。キューラのチャットでは生年月日のみ）・記録帳（タスクの題名・補足・締め切り。記録したキャラクターのチャット、およびキューラのチャットでは未完の件数）・献立帳と歩みの帳（キューラのチャットでは最新の献立名と最新の一歩）・服の相談の写真・商品ページの文・注文画面の写真・着た日の全身写真（保存せず属性付けのみ）・服の属性・身長と体型の言葉・好み（記録したキャラクターのチャット。キューラのチャットでは服の件数と、毎朝のコーデを組むときの全キャラクターの服の属性・2026-10-24・2026-10-25追加）・Google カレンダーの予定（題名・場所・日時・カレンダー名。つないだ場合。朝の一言の文面づくりでは、設定をオンにした場合にその日の予定の題名と時刻・2026-11-15追加）・iPhone のカレンダーの予定（題名と時刻。オンにした場合・2026-11-18追加）・iPhone のリマインダーのやること（題名と期日。オンにして選んだリストのみ・2026-11-18追加）</td><td>AI応答の生成・カロリー推定・栄養アドバイス・返信の相談・体調の気づかい・占いの読み・家計メモの読み取り・記録帳の整理と締め切りの気づかい・なりたい自分に照らした相談の返事・服の属性付けとコーデの提案・予定とやることに触れる会話と、朝の一言の文面づくり</td></tr>
-<tr><td>ElevenLabs（米国）</td><td>読み上げ対象の文章。音声通話を使った場合は、マイクの音声、キャラクターの返事の文、通話を始めるときに渡す情報（呼び名とその読み・性別・話し方の希望・進行中のシチュエーションの設定・直近の会話の本文）（2026-11-19追加）</td><td>音声合成・音声通話（音声の聞き取りと合成）</td></tr>
-<tr><td>Supabase（米国）</td><td>上記1の各情報</td><td>データの保管・認証</td></tr>
+<tr><td>Anthropic（米国）</td><td>会話内容（音声通話の文字起こしを含みます・2026-11-19追加）・登録した名前・自己紹介・なりたい自分（一文・手本・価値。コーチングをオンにしたキャラクターのみ）・添付した写真（湊の食事・食材、心愛のスクリーンショット）・カルテ（身長・体重等。記録したキャラクターのチャット、およびキューラのチャットでは要約）・体調カルテ・体調ノート（生理日・周期・体調・症状・気分・睡眠時間・基礎体温・服薬状況・メモ。同意して記録したキャラクターのチャット、およびキューラのチャットでは要約）・レシートの内容（店名・日付・品目・金額。記録したキャラクターのチャット、およびキューラのチャットでは今月の合計と件数）・現在地（町名まで。許可した場合）・占い帳（本名・生年月日・出生時刻・出生地とそこから算出した値。記録したキャラクターのチャット。キューラのチャットでは生年月日のみ）・タスク管理（タスクの題名・補足・締め切り。記録したキャラクターのチャット、およびキューラのチャットでは未完の件数）・献立帳と歩みの帳（キューラのチャットでは最新の献立名と最新の一歩）・服の相談の写真・商品ページの文・注文画面の写真・着た日の全身写真（保存せず属性付けのみ）・服の属性・身長と体型の言葉・好み（記録したキャラクターのチャット。キューラのチャットでは服の件数と、毎朝のコーデを組むときの全キャラクターの服の属性・2026-10-24・2026-10-25追加）・Google カレンダーの予定（題名・場所・日時・カレンダー名。つないだ場合。朝の一言の文面づくりでは、設定をオンにした場合にその日の予定の題名と時刻・2026-11-15追加）・iPhone のカレンダーの予定（題名と時刻。オンにした場合・2026-11-18追加）・iPhone のリマインダーのやること（題名と期日。オンにして選んだリストのみ・2026-11-18追加）</td><td>AI応答の生成・カロリー推定・栄養アドバイス・返信の相談・体調の気づかい・占いの読み・家計メモの読み取り・タスク管理の整理と締め切りの気づかい・なりたい自分に照らした相談の返事・服の属性付けとコーデの提案・予定とやることに触れる会話と、朝の一言の文面づくり</td></tr>
+<tr><td>ElevenLabs（米国）</td><td>読み上げ対象の文章（返事の読み上げ・ガイドの音声・目覚ましの文面）。音声通話を使った場合は、マイクの音声、キャラクターの返事の文、通話を始めるときに渡す情報（呼び名とその読み・性別・話し方の希望・進行中のシチュエーションの設定・直近の会話の本文）（2026-11-19追加）</td><td>音声合成・音声通話（音声の聞き取りと合成）</td></tr>
+<tr><td>Supabase（米国の会社。データベースとファイルは日本（東京）に保存。当方のサーバーの関数（Supabase Edge Functions）は米国を含む日本の外で動くことがあります）</td><td>上記1の各情報。ただし Google カレンダーの予定の一覧とカレンダーの一覧は、読むたびに処理するだけで保存しません（保存するものは「Google User Data」の節の G-5）</td><td>データの保管・認証</td></tr>
 <tr><td>PostHog（米国）</td><td>利用状況（会話本文・名前を除く）</td><td>利用分析</td></tr>
-<tr><td>Sentry（米国）</td><td>アプリとサーバで起きたエラーの情報（エラーの種類・発生箇所・端末の機種とOSの版・アプリの版。会話本文・名前・写真・カルテ・占い帳・現在地は含みません）</td><td>不具合の検知と修正</td></tr>
+<tr><td>Sentry（米国）</td><td>アプリとサーバで起きたエラーの情報（エラーの種類・発生箇所・端末の機種とOSの版・アプリの版。会話本文・名前・写真・カルテ・占い帳・現在地と、Google カレンダー・Google タスクのデータは含みません）</td><td>不具合の検知と修正</td></tr>
 <tr><td>Resend（米国）</td><td>メールアドレス</td><td>確認コードの送信</td></tr>
 <tr><td>気象庁（日本）</td><td>予報区のコード（都道府県単位。あなたを識別する情報は含みません。現在地の利用を許可した場合）</td><td>天気予報の取得</td></tr>
-<tr><td>Doist（Todoist・米国）</td><td>記録帳のタスク（題名・補足・締め切り・完了状況）。設定で Todoist への写しを選び、あなたの Todoist アカウントを接続した場合のみ</td><td>あなたの Todoist へのタスクの写し。接続の情報はサーバで暗号化して保存し、接続の解除で削除します</td></tr>
-<tr><td>Google（Google タスク・米国）</td><td>記録帳のタスク（題名・補足・締め切り・完了状況）。設定で Google タスクへの写しを選び、あなたの Google アカウントで追加の許可をした場合のみ</td><td>あなたの Google タスクの既定のリストへのタスクの写し（作成、題名・補足・締め切りの更新、完了と未完の切り替え。削除はしません）。写しは本アプリから Google タスクへの一方向です。あなたがもともと Google タスクに持っているタスクを読む機能は、いまの本アプリにはありません。当方が保存するのは、写したタスクの識別子だけです。接続の情報はサーバで暗号化して保存し、接続の解除で削除します（2026-11-19改訂）</td></tr>
-<tr><td>Google（Google カレンダー・米国）</td><td>カレンダーの予定（題名・場所・日時・カレンダー名）。設定で Google カレンダーをつなぎ、あなたの Google アカウントで許可をした場合のみ</td><td>会話・朝の一言・予定の前の声かけでキャラクターが予定に触れるための読み取り（読んだ予定の一覧は保存しません）と、会話で頼み確認の札で［カレンダーに入れる］を押した予定の、あなたの主カレンダーへの作成。接続の情報はサーバで暗号化して保存し、接続の解除で削除します（2026-11-19改訂）</td></tr>
+<tr><td>Doist（Todoist・米国）</td><td>タスク管理のタスク（題名・補足・締め切り・完了状況）。設定で Todoist への写しを選び、あなたの Todoist アカウントを接続した場合のみ</td><td>あなたの Todoist へのタスクの写し。接続の情報はサーバで暗号化して保存し、接続の解除で削除します</td></tr>
+<tr><td>Google（Google タスク・米国）</td><td>タスク管理のタスク（題名・補足・締め切り・完了状況）。設定で Google タスクへの写しを選び、あなたの Google アカウントで追加の許可をした場合のみ</td><td>あなたの Google タスクの既定のリストへのタスクの写し（作成、題名・補足・締め切りの更新、完了と未完の切り替え。削除はしません）。写しは本アプリから Google タスクへの一方向です。あなたがもともと Google タスクに持っているタスクを、いまの本アプリは読みません。当方が保存するのは、写したタスクの識別子だけです。接続の情報はサーバで暗号化して保存し、接続の解除で削除します（2026-11-19改訂）</td></tr>
+<tr><td>Google（Google カレンダー・米国）</td><td>カレンダーの予定（題名・場所・日時・カレンダー名）。設定で Google カレンダーをつなぎ、あなたの Google アカウントで許可をした場合のみ</td><td>会話・前の晩の一言・朝の一言・予定の前の声かけでキャラクターが予定に触れるための読み取り（読んだ予定の一覧は保存しません）と、会話で頼み確認のカードで［カレンダーに入れる］を押した予定の、あなたの主カレンダーへの作成。接続の情報はサーバで暗号化して保存し、接続の解除で削除します（2026-11-19改訂）</td></tr>
 <tr><td>RevenueCat（米国）</td><td>匿名の利用者ID（アカウントの識別子。氏名・メールアドレスは含みません）・Appleの購入情報（購入レシートの情報、取引の識別子、購読の状態と期間）・端末情報（OSとアプリのバージョン、国・地域、言語等）</td><td>購読状態の管理（月額プラン）</td></tr>
 <tr><td>AppsFlyer（イスラエル）</td><td>上記1の「広告の計測情報」</td><td>広告の効果測定（どの広告からインストールされたかの計測・2026-11-02追加）</td></tr>
 <tr><td>X（X Corp.・米国）</td><td>広告経由のインストールの計測結果（AppsFlyer を通じて。iOS の追跡を許可した場合は広告識別子を含みます）</td><td>当方が X に出した広告の効果測定（2026-11-02追加）</td></tr>
 </table>
 <p><strong>広告の計測と、その止め方（2026-11-02追加）</strong>: 当方は、X に出した広告からのインストールを数えるため、計測サービスの AppsFlyer と広告の配信元の X との間で上記の情報をやり取りします。このデータは広告の効果測定にだけ使い、受け取った日から90日で破棄します。アプリをまたいだ追跡（広告識別子 IDFA の利用）は、アプリ内で一度だけ表示する iOS の許可画面で「許可しない」を選ぶか、端末の「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも止められます。止めても本アプリの機能は変わりません。止めた場合も、インストールの計測は広告識別子を含まない情報と Apple の SKAdNetwork（個人を識別しない集計）で行います。AppsFlyer における情報の取り扱いは同社のプライバシーポリシー（<a href="https://www.appsflyer.com/legal/privacy-policy/">https://www.appsflyer.com/legal/privacy-policy/</a>）、X については同社のプライバシーポリシー（<a href="https://x.com/privacy">https://x.com/privacy</a>）をご覧ください。</p>
 <p>RevenueCatにおける情報の取り扱いは、同社のプライバシーポリシー（<a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>）をご覧ください。</p>
-<p id="google-user-data"><strong>Google のサービスから得た情報の取り扱い（2026-11-19追加）</strong>: 本アプリが Google の API から受け取った情報の利用は、Limited Use の要件を含む <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>に従います。<span lang="en">Cura's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</span></p>
-<ul>
-<li>Google カレンダーと Google タスクから得た情報は、あなたが使う本アプリの機能（会話でキャラクターが予定に触れること、朝の一言、予定の前の声かけ、頼まれた予定の作成、記録帳のタスクの写し）を提供するためにだけ使います</li>
-<li>この情報を広告に使うこと、第三者に販売すること、信用の評価に使うことはありません</li>
-<li>この情報を、汎用のAI・機械学習モデルの開発・改善・学習に使いません。<span lang="en">Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models.</span></li>
-<li>この情報を外部へ送るのは、上記の機能を提供するために必要な場合だけです。送る先は、返事を作る Anthropic と、データを保管する Supabase です。予定に触れたキャラクターの返事を読み上げたとき、または音声通話を始めたときは、その返事の文章が ElevenLabs に渡ります</li>
-<li>当方の担当者が、この情報や、この情報に触れた会話の本文を読むことはありません。あなたの同意を得た場合、不正利用や不具合の調査に必要な場合、法令に基づく場合を除きます</li>
-</ul>
+<p>Google から受け取るデータの取り扱いは、本ページの先頭の「Google User Data」の節とその和訳に書いています。Google のデータについては、その節が優先します。</p>
 
 <h2>4. AIの学習への利用</h2>
-<p>取得した情報を独自AIの学習に利用することは、現在行っていません。将来行う場合は、事前に本ポリシーを改定し、同意を取得します。上記外部サービスは、当方との契約形態において入力データをサービス側モデルの学習に利用しません。Google カレンダーと Google タスクから得た情報は、独自AIの学習にも、汎用のAI・機械学習モデルの学習にも利用しません（上記3・2026-11-19追加）。</p>
+<p>取得した情報を独自AIの学習に利用することは、現在行っていません。将来行う場合は、事前に本ポリシーを改定し、同意を取得します。Anthropic は、商用の利用規約により、入力データをモデルの学習に使えません。ElevenLabs については、当方のアカウントで、データをモデルの改善に使うことを許す設定をオフにしています。Google から受け取るデータと、そこから作ったデータは、独自AIの学習にも、汎用のAI・機械学習モデルの学習にも利用しません。上の「将来行う場合」にも含めません（「Google User Data」の節）。</p>
 
 <h2>5. 保存期間と削除</h2>
 <ul>
-<li>会話内容・登録情報は、サービス提供に必要な期間保存します</li>
+<li>会話内容・登録情報は、サービス提供に必要な期間保存します。Google から受け取るデータの保存期間と削除の方法は、「Google User Data」の節の G-5 と G-6 に書いています</li>
 <li>音声通話の文字起こしは、会話内容として同じ期間保存し、退会すると消えます。通話の録音は保存しません。ElevenLabs では、通話の文字起こしと、通話を始めるときに渡した情報を、通話が終わったあとに消す設定（保持期間0日）にしています。消えるまでに数十分かかることがあります。通話の日時、長さ、費用の記録は、ElevenLabs に残ります（2026-11-19追加）</li>
-<li>アプリ内で会話をリセットした場合、リセット前の会話はあなたの画面には表示されなくなりますが、サーバー上には保存され、利用状況の分析によるサービスの改善のために利用します。リセットはデータの削除ではありません。Google カレンダーの予定に触れた会話の文は、この分析に使いません（2026-11-19追加）</li>
+<li>アプリ内で会話をリセットした場合、リセット前の会話はあなたの画面には表示されなくなりますが、サーバー上には保存され、アプリの機能改善のために利用します。利用状況の分析では、会話の文を読まず、発言の数と長さだけを数えます。リセットはデータの削除ではありません。</li>
 <li>会話をリセットすると、上記の「会話から抽出した記録」のうち物語の状態は削除されます（会話の本文そのものは、上記のとおりサーバー上には残ります）</li>
 <li>家計メモ（レシートの内容）は、マイページの家計メモから1件ずつ、または全部をいつでも削除できます。退会すると消えます</li>
 <li>カルテ・体調ノート・占い帳は、マイページのキャラクターのカードから、キャラクターごと、またはすべてのキャラクターの分をまとめて削除できます。その機能を一時的に止めている間も削除できます</li>
 <li>自己紹介・なりたい自分は、マイページからいつでも編集・削除できます。退会すると消えます</li>
-<li>記録帳（タスク）は、マイページの記録帳から1件ずついつでも削除できます。退会すると消えます。iOS のリマインダーへ写したものは、お使いの端末のリマインダーアプリに残ります（当方のサーバを経由しません）</li>
+<li>タスクは、マイページのタスク管理から1件ずついつでも削除できます。退会すると消えます。Google タスクへ写したタスクの識別子が残る場合は、「Google User Data」の節の G-5 に書いています。iOS のリマインダーへ写したものは、お使いの端末のリマインダーアプリに残ります（当方のサーバを経由しません）</li>
 <li>iPhone のカレンダーに作った予定は、お使いの端末のカレンダーアプリに残り、退会しても消えません（当方のサーバを経由しません）。消すときはカレンダーアプリから消してください</li>
 <li>購入情報のうち取引の記録（利用者IDと取引の情報）は、会計・税務上の記録として、退会後も法令等で必要な期間保存します</li>
-<li>アプリを削除してもサーバー上のデータは残る場合があります。データの削除を希望する場合は下記窓口へご連絡ください。合理的な期間内に削除します</li>
+<li>アプリを削除してもサーバー上のデータは残る場合があります。データの削除を希望する場合は下記窓口へご連絡ください。合理的な期間内に削除します。Google から受け取るデータに触れた会話・記録・音声の削除の期限は、「Google User Data」の節の G-6 に書いています</li>
 </ul>
 
 <h2>6. 安全管理</h2>
@@ -111,6 +225,6 @@
 <h2>9. お問い合わせ窓口</h2>
 <p>株式会社xCura　info@xcura.care</p>
 
-<footer>最終更新: 2026-11-19　|　<a href="terms.html">利用規約</a>　|　<a href="tokusho.html">特定商取引法に基づく表記</a></footer>
+<footer>最終更新: 2026-12-26　|　<a href="terms.html">利用規約</a>　|　<a href="tokusho.html">特定商取引法に基づく表記</a></footer>
 </body>
 </html>
